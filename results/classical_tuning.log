@@ -1,0 +1,386 @@
+tuning on 100 DeepCrack training images
+[frangi] stage 1 (ODS of score map)
+    pre              -> gamma                  0.4192
+    denoise          -> median                 0.4192
+    denoise_size     -> 7                      0.4470
+    norm_percentile  -> 99.9                   0.4470
+    frangi_sigmas    -> (6, 12, 18, 24)        0.6187
+    frangi_beta      -> 1.0                    0.6199
+    pre              -> gamma                  0.6199
+    denoise          -> bilateral              0.6441
+    denoise_size     -> 13                     0.6458
+    norm_percentile  -> 99.9                   0.6458
+    frangi_sigmas    -> (6, 12, 18, 24)        0.6458
+    frangi_beta      -> 1.0                    0.6458
+[frangi] stage 2 (F1 of binary mask)
+    threshold        -> fixed                  0.6464
+    fixed_t          -> 0.25                   0.6546
+    otsu_scale       -> 1.0                    0.6546
+    sauvola_window   -> 51                     0.6546
+    sauvola_k        -> 0.2                    0.6546
+    hysteresis       -> 0.0                    0.6546
+    close            -> 9                      0.6557
+    open             -> 0                      0.6557
+    min_area         -> 400                    0.6658
+    min_elongation   -> 5.0                    0.6684
+    threshold        -> fixed                  0.6684
+    fixed_t          -> 0.2                    0.6768
+    otsu_scale       -> 1.0                    0.6768
+    sauvola_window   -> 51                     0.6768
+    sauvola_k        -> 0.2                    0.6768
+    hysteresis       -> 0.0                    0.6768
+    close            -> 9                      0.6768
+    open             -> 0                      0.6768
+    min_area         -> 400                    0.6768
+    min_elongation   -> 5.0                    0.6768
+[frangi] done in 136s: {'ods': 0.6458446623614359, 'f1': 0.6768439894185969}
+[gabor] stage 1 (ODS of score map)
+    pre              -> gamma                  0.5572
+    denoise          -> median                 0.5572
+    denoise_size     -> 5                      0.5572
+    norm_percentile  -> 99.9                   0.5572
+    gabor_lambdas    -> (16, 32, 48)           0.6290
+    pre              -> gamma                  0.6290
+    denoise          -> none                   0.6424
+    denoise_size     -> 5                      0.6424
+    norm_percentile  -> 99.9                   0.6424
+    gabor_lambdas    -> (16, 32, 48)           0.6424
+[gabor] stage 2 (F1 of binary mask)
+    threshold        -> sauvola                0.6043
+    fixed_t          -> 0.3                    0.6043
+    otsu_scale       -> 1.0                    0.6043
+    sauvola_window   -> 51                     0.6043
+    sauvola_k        -> 0.3                    0.6237
+    hysteresis       -> 0.0                    0.6237
+    close            -> 9                      0.6261
+    open             -> 3                      0.6262
+    min_area         -> 400                    0.6277
+    min_elongation   -> 5.0                    0.6298
+    threshold        -> sauvola                0.6298
+    fixed_t          -> 0.3                    0.6298
+    otsu_scale       -> 1.0                    0.6298
+    sauvola_window   -> 101                    0.6466
+    sauvola_k        -> 0.3                    0.6466
+    hysteresis       -> 0.0                    0.6466
+    close            -> 9                      0.6466
+    open             -> 3                      0.6466
+    min_area         -> 800                    0.6479
+    min_elongation   -> 8.0                    0.6503
+[gabor] done in 44s: {'ods': 0.642420681749575, 'f1': 0.6502959289365909}
+[blackhat] stage 1 (ODS of score map)
+    pre              -> gamma                  0.6180
+    denoise          -> median                 0.6180
+    denoise_size     -> 5                      0.6180
+    norm_percentile  -> 99.9                   0.6180
+    blackhat_size    -> 71                     0.7221
+    pre              -> gamma                  0.7221
+    denoise          -> median                 0.7221
+    denoise_size     -> 5                      0.7221
+    norm_percentile  -> 99.9                   0.7221
+    blackhat_size    -> 71                     0.7221
+[blackhat] stage 2 (F1 of binary mask)
+    threshold        -> sauvola                0.6536
+    fixed_t          -> 0.3                    0.6536
+    otsu_scale       -> 1.0                    0.6536
+    sauvola_window   -> 25                     0.6995
+    sauvola_k        -> 0.3                    0.7172
+    hysteresis       -> 0.0                    0.7172
+    close            -> 5                      0.7207
+    open             -> 0                      0.7207
+    min_area         -> 200                    0.7281
+    min_elongation   -> 3.0                    0.7284
+    threshold        -> sauvola                0.7284
+    fixed_t          -> 0.3                    0.7284
+    otsu_scale       -> 1.0                    0.7284
+    sauvola_window   -> 51                     0.7647
+    sauvola_k        -> 0.3                    0.7647
+    hysteresis       -> 0.0                    0.7647
+    close            -> 5                      0.7647
+    open             -> 0                      0.7647
+    min_area         -> 400                    0.7661
+    min_elongation   -> 5.0                    0.7695
+[blackhat] done in 33s: {'ods': 0.7221056134812357, 'f1': 0.7695391012825858}
+[sobel] stage 1 (ODS of score map)
+    pre              -> gamma                  0.3276
+    denoise          -> gaussian               0.3414
+    denoise_size     -> 13                     0.3757
+    norm_percentile  -> 99.9                   0.3757
+    pre              -> gamma                  0.3757
+    denoise          -> bilateral              0.3817
+    denoise_size     -> 13                     0.3817
+    norm_percentile  -> 99.9                   0.3817
+[sobel] stage 2 (F1 of binary mask)
+    threshold        -> sauvola                0.4376
+    fixed_t          -> 0.3                    0.4376
+    otsu_scale       -> 1.0                    0.4376
+    sauvola_window   -> 151                    0.4571
+    sauvola_k        -> 0.2                    0.4571
+    hysteresis       -> 0.0                    0.4571
+    close            -> 9                      0.5020
+    open             -> 3                      0.5059
+    min_area         -> 400                    0.5232
+    min_elongation   -> 8.0                    0.5415
+    threshold        -> sauvola                0.5415
+    fixed_t          -> 0.3                    0.5415
+    otsu_scale       -> 1.0                    0.5415
+    sauvola_window   -> 151                    0.5415
+    sauvola_k        -> 0.2                    0.5415
+    hysteresis       -> 0.0                    0.5415
+    close            -> 9                      0.5415
+    open             -> 0                      0.5430
+    min_area         -> 200                    0.5450
+    min_elongation   -> 12.0                   0.5484
+[sobel] done in 21s: {'ods': 0.381680081047616, 'f1': 0.5484330952977993}
+[none] stage 1 (ODS of score map)
+    pre              -> none                   0.6674
+    denoise          -> median                 0.6674
+    denoise_size     -> 5                      0.6674
+    pre              -> none                   0.6674
+    denoise          -> median                 0.6674
+    denoise_size     -> 5                      0.6674
+[none] stage 2 (F1 of binary mask)
+    threshold        -> sauvola                0.6831
+    fixed_t          -> 0.3                    0.6831
+    otsu_scale       -> 1.0                    0.6831
+    sauvola_window   -> 25                     0.7009
+    sauvola_k        -> 0.3                    0.7089
+    hysteresis       -> 0.0                    0.7089
+    close            -> 5                      0.7126
+    open             -> 0                      0.7126
+    min_area         -> 100                    0.7126
+    min_elongation   -> 5.0                    0.7167
+    threshold        -> sauvola                0.7167
+    fixed_t          -> 0.3                    0.7167
+    otsu_scale       -> 1.0                    0.7167
+    sauvola_window   -> 101                    0.7786
+    sauvola_k        -> 0.3                    0.7786
+    hysteresis       -> 0.0                    0.7786
+    close            -> 3                      0.7814
+    open             -> 0                      0.7814
+    min_area         -> 100                    0.7814
+    min_elongation   -> 5.0                    0.7814
+[none] done in 21s: {'ods': 0.6674320081295595, 'f1': 0.7813883024214172}
+[canny] single stage (F1)
+    pre              -> gamma                  0.1534
+    denoise          -> median                 0.1534
+    denoise_size     -> 9                      0.1870
+    canny_low        -> 50                     0.1870
+    canny_high       -> 150                    0.1870
+    close            -> 9                      0.3923
+    min_area         -> 200                    0.4127
+    pre              -> gamma                  0.4127
+    denoise          -> median                 0.4127
+    denoise_size     -> 9                      0.4127
+    canny_low        -> 80                     0.4205
+    canny_high       -> 100                    0.4290
+    close            -> 9                      0.4290
+    min_area         -> 200                    0.4290
+[canny] done in 13s: {'f1': 0.4289922373158362}
+evaluating frozen configs from classical_best.json
+TEST frangi  deepcrack F1 0.7042 P 0.8074 R 0.6244 IoU 0.5434 F1tol2 0.8127 ODS 0.6916 OIS 0.7814 238 ms
+TEST frangi  cfd       F1 0.4238 P 0.2988 R 0.7283 IoU 0.2689 F1tol2 0.6624 ODS 0.4421 OIS 0.4894 175 ms
+TEST gabor   deepcrack F1 0.6783 P 0.7184 R 0.6424 IoU 0.5132 F1tol2 0.7861 ODS 0.6845 OIS 0.7364 44 ms
+TEST gabor   cfd       F1 0.4610 P 0.3507 R 0.6724 IoU 0.2995 F1tol2 0.6884 ODS 0.4488 OIS 0.4997 42 ms
+TEST blackhat deepcrack F1 0.7846 P 0.9026 R 0.6939 IoU 0.6456 F1tol2 0.8656 ODS 0.7583 OIS 0.8170 57 ms
+TEST blackhat cfd       F1 0.4919 P 0.4344 R 0.5670 IoU 0.3262 F1tol2 0.6724 ODS 0.3799 OIS 0.4432 45 ms
+TEST sobel   deepcrack F1 0.5743 P 0.6412 R 0.5200 IoU 0.4028 F1tol2 0.7019 ODS 0.3918 OIS 0.5134 11 ms
+TEST sobel   cfd       F1 0.3063 P 0.2006 R 0.6477 IoU 0.1808 F1tol2 0.5048 ODS 0.1904 OIS 0.2560 10 ms
+TEST none    deepcrack F1 0.8240 P 0.8431 R 0.8057 IoU 0.7007 F1tol2 0.8893 ODS 0.7088 OIS 0.8256 7 ms
+TEST none    cfd       F1 0.0227 P 0.8160 R 0.0115 IoU 0.0115 F1tol2 0.0309 ODS 0.2200 OIS 0.3495 5 ms
+TEST canny   deepcrack F1 0.5133 P 0.6770 R 0.4133 IoU 0.3452 F1tol2 0.6643 ODS 0.2013 OIS 0.2153 3 ms
+TEST canny   cfd       F1 0.0071 P 0.6566 R 0.0036 IoU 0.0036 F1tol2 0.0086 ODS 0.0075 OIS 0.0052 2 ms
+ABL  full pipeline                      deepcrack F1 0.8240 IoU 0.7007 ODS 0.7088
+ABL  full pipeline                      cfd       F1 0.0227 IoU 0.0115 ODS 0.2200
+ABL  - noise reduction                  deepcrack F1 0.7591 IoU 0.6117 ODS 0.6771
+ABL  - noise reduction                  cfd       F1 0.1936 IoU 0.1072 ODS 0.2753
+ABL  - crack enhancement                deepcrack F1 0.8240 IoU 0.7007 ODS 0.7088
+ABL  - crack enhancement                cfd       F1 0.0227 IoU 0.0115 ODS 0.2200
+ABL  - adaptive threshold (fixed 0.5)   deepcrack F1 0.5579 IoU 0.3869 ODS 0.7088
+ABL  - adaptive threshold (fixed 0.5)   cfd       F1 0.1087 IoU 0.0575 ODS 0.2200
+ABL  - morphology                       deepcrack F1 0.8250 IoU 0.7022 ODS 0.7088
+ABL  - morphology                       cfd       F1 0.0219 IoU 0.0111 ODS 0.2200
+ABL  - component filter                 deepcrack F1 0.7659 IoU 0.6206 ODS 0.7088
+ABL  - component filter                 cfd       F1 0.0939 IoU 0.0493 ODS 0.2200
+ABL  - all post-processing              deepcrack F1 0.7663 IoU 0.6211 ODS 0.7088
+ABL  - all post-processing              cfd       F1 0.0930 IoU 0.0488 ODS 0.2200
+done
+evaluating frozen configs from classical_best.json
+TEST frangi  deepcrack F1 0.7042 P 0.8074 R 0.6244 IoU 0.5434 F1tol2 0.8127 ODS 0.6916 OIS 0.7814 237 ms
+TEST frangi  cfd       F1 0.4238 P 0.2988 R 0.7283 IoU 0.2689 F1tol2 0.6624 ODS 0.4421 OIS 0.4894 174 ms
+TEST gabor   deepcrack F1 0.6783 P 0.7184 R 0.6424 IoU 0.5132 F1tol2 0.7861 ODS 0.6845 OIS 0.7364 44 ms
+TEST gabor   cfd       F1 0.4610 P 0.3507 R 0.6724 IoU 0.2995 F1tol2 0.6884 ODS 0.4488 OIS 0.4997 42 ms
+TEST blackhat deepcrack F1 0.7846 P 0.9026 R 0.6939 IoU 0.6456 F1tol2 0.8656 ODS 0.7583 OIS 0.8170 57 ms
+TEST blackhat cfd       F1 0.4919 P 0.4344 R 0.5670 IoU 0.3262 F1tol2 0.6724 ODS 0.3799 OIS 0.4432 44 ms
+TEST sobel   deepcrack F1 0.5743 P 0.6412 R 0.5200 IoU 0.4028 F1tol2 0.7019 ODS 0.3918 OIS 0.5134 11 ms
+TEST sobel   cfd       F1 0.3063 P 0.2006 R 0.6477 IoU 0.1808 F1tol2 0.5048 ODS 0.1904 OIS 0.2560 10 ms
+TEST none    deepcrack F1 0.8240 P 0.8431 R 0.8057 IoU 0.7007 F1tol2 0.8893 ODS 0.7088 OIS 0.8256 7 ms
+TEST none    cfd       F1 0.0227 P 0.8160 R 0.0115 IoU 0.0115 F1tol2 0.0309 ODS 0.2200 OIS 0.3495 5 ms
+TEST canny   deepcrack F1 0.5133 P 0.6770 R 0.4133 IoU 0.3452 F1tol2 0.6643 ODS 0.2013 OIS 0.2153 3 ms
+TEST canny   cfd       F1 0.0071 P 0.6566 R 0.0036 IoU 0.0036 F1tol2 0.0086 ODS 0.0075 OIS 0.0052 2 ms
+ABL  none     full pipeline                      deepcrack F1 0.8240 IoU 0.7007 ODS 0.7088
+ABL  none     full pipeline                      cfd       F1 0.0227 IoU 0.0115 ODS 0.2200
+ABL  none     - noise reduction                  deepcrack F1 0.7591 IoU 0.6117 ODS 0.6771
+ABL  none     - noise reduction                  cfd       F1 0.1936 IoU 0.1072 ODS 0.2753
+ABL  none     - adaptive threshold (fixed 0.5)   deepcrack F1 0.5579 IoU 0.3869 ODS 0.7088
+ABL  none     - adaptive threshold (fixed 0.5)   cfd       F1 0.1087 IoU 0.0575 ODS 0.2200
+ABL  none     - morphology                       deepcrack F1 0.8250 IoU 0.7022 ODS 0.7088
+ABL  none     - morphology                       cfd       F1 0.0219 IoU 0.0111 ODS 0.2200
+ABL  none     - component filter                 deepcrack F1 0.7659 IoU 0.6206 ODS 0.7088
+ABL  none     - component filter                 cfd       F1 0.0939 IoU 0.0493 ODS 0.2200
+ABL  none     - all post-processing              deepcrack F1 0.7663 IoU 0.6211 ODS 0.7088
+ABL  none     - all post-processing              cfd       F1 0.0930 IoU 0.0488 ODS 0.2200
+ABL  blackhat full pipeline                      deepcrack F1 0.7846 IoU 0.6456 ODS 0.7583
+ABL  blackhat full pipeline                      cfd       F1 0.4919 IoU 0.3262 ODS 0.3799
+ABL  blackhat - pre-processing                   deepcrack F1 0.8071 IoU 0.6766 ODS 0.7632
+ABL  blackhat - pre-processing                   cfd       F1 0.4908 IoU 0.3252 ODS 0.3830
+ABL  blackhat - noise reduction                  deepcrack F1 0.7331 IoU 0.5786 ODS 0.6913
+ABL  blackhat - noise reduction                  cfd       F1 0.2669 IoU 0.1540 ODS 0.2841
+ABL  blackhat - crack enhancement                deepcrack F1 0.7139 IoU 0.5550 ODS 0.7085
+ABL  blackhat - crack enhancement                cfd       F1 0.0035 IoU 0.0017 ODS 0.2203
+ABL  blackhat - adaptive threshold (fixed 0.5)   deepcrack F1 0.7612 IoU 0.6145 ODS 0.7583
+ABL  blackhat - adaptive threshold (fixed 0.5)   cfd       F1 0.3719 IoU 0.2284 ODS 0.3799
+ABL  blackhat - morphology                       deepcrack F1 0.7746 IoU 0.6322 ODS 0.7583
+ABL  blackhat - morphology                       cfd       F1 0.4549 IoU 0.2944 ODS 0.3799
+ABL  blackhat - component filter                 deepcrack F1 0.7359 IoU 0.5821 ODS 0.7583
+ABL  blackhat - component filter                 cfd       F1 0.2804 IoU 0.1630 ODS 0.3799
+ABL  blackhat - all post-processing              deepcrack F1 0.7335 IoU 0.5792 ODS 0.7583
+ABL  blackhat - all post-processing              cfd       F1 0.2880 IoU 0.1682 ODS 0.3799
+done
+evaluating frozen configs from classical_best.json
+TEST frangi  deepcrack F1 0.7042 P 0.8074 R 0.6244 IoU 0.5434 F1tol2 0.8127 ODS 0.6916 OIS 0.7814 240 ms
+TEST frangi  cfd       F1 0.4238 P 0.2988 R 0.7283 IoU 0.2689 F1tol2 0.6624 ODS 0.4421 OIS 0.4894 177 ms
+TEST gabor   deepcrack F1 0.6783 P 0.7184 R 0.6424 IoU 0.5132 F1tol2 0.7861 ODS 0.6845 OIS 0.7364 73 ms
+TEST gabor   cfd       F1 0.4610 P 0.3507 R 0.6724 IoU 0.2995 F1tol2 0.6884 ODS 0.4488 OIS 0.4997 70 ms
+TEST blackhat deepcrack F1 0.7846 P 0.9026 R 0.6939 IoU 0.6456 F1tol2 0.8656 ODS 0.7583 OIS 0.8170 62 ms
+TEST blackhat cfd       F1 0.4919 P 0.4344 R 0.5670 IoU 0.3262 F1tol2 0.6724 ODS 0.3799 OIS 0.4432 44 ms
+TEST sobel   deepcrack F1 0.5743 P 0.6412 R 0.5200 IoU 0.4028 F1tol2 0.7019 ODS 0.3918 OIS 0.5134 14 ms
+TEST sobel   cfd       F1 0.3063 P 0.2006 R 0.6477 IoU 0.1808 F1tol2 0.5048 ODS 0.1904 OIS 0.2560 12 ms
+TEST none    deepcrack F1 0.8240 P 0.8431 R 0.8057 IoU 0.7007 F1tol2 0.8893 ODS 0.7088 OIS 0.8256 7 ms
+TEST none    cfd       F1 0.0227 P 0.8160 R 0.0115 IoU 0.0115 F1tol2 0.0309 ODS 0.2200 OIS 0.3495 5 ms
+TEST canny   deepcrack F1 0.5133 P 0.6770 R 0.4133 IoU 0.3452 F1tol2 0.6643 ODS 0.2013 OIS 0.2153 4 ms
+TEST canny   cfd       F1 0.0071 P 0.6566 R 0.0036 IoU 0.0036 F1tol2 0.0086 ODS 0.0075 OIS 0.0052 2 ms
+ABL  none     full pipeline                      deepcrack F1 0.8240 IoU 0.7007 ODS 0.7088
+ABL  none     full pipeline                      cfd       F1 0.0227 IoU 0.0115 ODS 0.2200
+ABL  none     - noise reduction                  deepcrack F1 0.7591 IoU 0.6117 ODS 0.6771
+ABL  none     - noise reduction                  cfd       F1 0.1936 IoU 0.1072 ODS 0.2753
+ABL  none     - local threshold (global Otsu)    deepcrack F1 0.4586 IoU 0.2975 ODS 0.7088
+ABL  none     - local threshold (global Otsu)    cfd       F1 0.0842 IoU 0.0439 ODS 0.2200
+ABL  none     - local threshold (best fixed)     deepcrack F1 0.7171 IoU 0.5590 ODS 0.7088
+ABL  none     - local threshold (best fixed)     cfd       F1 0.0256 IoU 0.0130 ODS 0.2200
+ABL  none     - morphology                       deepcrack F1 0.8250 IoU 0.7022 ODS 0.7088
+ABL  none     - morphology                       cfd       F1 0.0219 IoU 0.0111 ODS 0.2200
+ABL  none     - component filter                 deepcrack F1 0.7659 IoU 0.6206 ODS 0.7088
+ABL  none     - component filter                 cfd       F1 0.0939 IoU 0.0493 ODS 0.2200
+ABL  none     - all post-processing              deepcrack F1 0.7663 IoU 0.6211 ODS 0.7088
+ABL  none     - all post-processing              cfd       F1 0.0930 IoU 0.0488 ODS 0.2200
+ABL  blackhat full pipeline                      deepcrack F1 0.7846 IoU 0.6456 ODS 0.7583
+ABL  blackhat full pipeline                      cfd       F1 0.4919 IoU 0.3262 ODS 0.3799
+ABL  blackhat - pre-processing                   deepcrack F1 0.8071 IoU 0.6766 ODS 0.7632
+ABL  blackhat - pre-processing                   cfd       F1 0.4908 IoU 0.3252 ODS 0.3830
+ABL  blackhat - noise reduction                  deepcrack F1 0.7331 IoU 0.5786 ODS 0.6913
+ABL  blackhat - noise reduction                  cfd       F1 0.2669 IoU 0.1540 ODS 0.2841
+ABL  blackhat - crack enhancement                deepcrack F1 0.7139 IoU 0.5550 ODS 0.7085
+ABL  blackhat - crack enhancement                cfd       F1 0.0035 IoU 0.0017 ODS 0.2203
+ABL  blackhat - local threshold (global Otsu)    deepcrack F1 0.5374 IoU 0.3675 ODS 0.7583
+ABL  blackhat - local threshold (global Otsu)    cfd       F1 0.0964 IoU 0.0506 ODS 0.3799
+ABL  blackhat - local threshold (best fixed)     deepcrack F1 0.7826 IoU 0.6428 ODS 0.7583
+ABL  blackhat - local threshold (best fixed)     cfd       F1 0.2722 IoU 0.1575 ODS 0.3799
+ABL  blackhat - morphology                       deepcrack F1 0.7746 IoU 0.6322 ODS 0.7583
+ABL  blackhat - morphology                       cfd       F1 0.4549 IoU 0.2944 ODS 0.3799
+ABL  blackhat - component filter                 deepcrack F1 0.7359 IoU 0.5821 ODS 0.7583
+ABL  blackhat - component filter                 cfd       F1 0.2804 IoU 0.1630 ODS 0.3799
+ABL  blackhat - all post-processing              deepcrack F1 0.7335 IoU 0.5792 ODS 0.7583
+ABL  blackhat - all post-processing              cfd       F1 0.2880 IoU 0.1682 ODS 0.3799
+done
+evaluating frozen configs from classical_best.json
+TEST frangi  deepcrack F1 0.7042 P 0.8074 R 0.6244 IoU 0.5434 F1tol2 0.8127 ODS 0.6916 OIS 0.7814 393 ms
+TEST frangi  cfd       F1 0.4238 P 0.2988 R 0.7283 IoU 0.2689 F1tol2 0.6624 ODS 0.4421 OIS 0.4894 399 ms
+TEST gabor   deepcrack F1 0.6783 P 0.7184 R 0.6424 IoU 0.5132 F1tol2 0.7861 ODS 0.6845 OIS 0.7364 115 ms
+TEST gabor   cfd       F1 0.4610 P 0.3507 R 0.6724 IoU 0.2995 F1tol2 0.6884 ODS 0.4488 OIS 0.4997 132 ms
+TEST blackhat deepcrack F1 0.7846 P 0.9026 R 0.6939 IoU 0.6456 F1tol2 0.8656 ODS 0.7583 OIS 0.8170 78 ms
+TEST blackhat cfd       F1 0.4919 P 0.4344 R 0.5670 IoU 0.3262 F1tol2 0.6724 ODS 0.3799 OIS 0.4432 44 ms
+TEST sobel   deepcrack F1 0.5743 P 0.6412 R 0.5200 IoU 0.4028 F1tol2 0.7019 ODS 0.3918 OIS 0.5134 27 ms
+TEST sobel   cfd       F1 0.3063 P 0.2006 R 0.6477 IoU 0.1808 F1tol2 0.5048 ODS 0.1905 OIS 0.2560 26 ms
+TEST none    deepcrack F1 0.8240 P 0.8431 R 0.8057 IoU 0.7007 F1tol2 0.8893 ODS 0.7088 OIS 0.8256 13 ms
+TEST none    cfd       F1 0.0227 P 0.8160 R 0.0115 IoU 0.0115 F1tol2 0.0309 ODS 0.2200 OIS 0.3495 7 ms
+TEST canny   deepcrack F1 0.5133 P 0.6770 R 0.4133 IoU 0.3452 F1tol2 0.6643 ODS 0.2013 OIS 0.2153 11 ms
+TEST canny   cfd       F1 0.0071 P 0.6566 R 0.0036 IoU 0.0036 F1tol2 0.0086 ODS 0.0075 OIS 0.0052 6 ms
+ABL  none     full pipeline                      deepcrack F1 0.8240 IoU 0.7007 ODS 0.7088
+ABL  none     full pipeline                      cfd       F1 0.0227 IoU 0.0115 ODS 0.2200
+ABL  none     - noise reduction                  deepcrack F1 0.7591 IoU 0.6117 ODS 0.6771
+ABL  none     - noise reduction                  cfd       F1 0.1936 IoU 0.1072 ODS 0.2753
+ABL  none     - local threshold (global Otsu)    deepcrack F1 0.4586 IoU 0.2975 ODS 0.7088
+ABL  none     - local threshold (global Otsu)    cfd       F1 0.0842 IoU 0.0439 ODS 0.2200
+ABL  none     - local threshold (best fixed)     deepcrack F1 0.7171 IoU 0.5590 ODS 0.7088
+ABL  none     - local threshold (best fixed)     cfd       F1 0.0256 IoU 0.0130 ODS 0.2200
+ABL  none     - morphology                       deepcrack F1 0.8250 IoU 0.7022 ODS 0.7088
+ABL  none     - morphology                       cfd       F1 0.0219 IoU 0.0111 ODS 0.2200
+ABL  none     - component filter                 deepcrack F1 0.7659 IoU 0.6206 ODS 0.7088
+ABL  none     - component filter                 cfd       F1 0.0939 IoU 0.0493 ODS 0.2200
+ABL  none     - all post-processing              deepcrack F1 0.7663 IoU 0.6211 ODS 0.7088
+ABL  none     - all post-processing              cfd       F1 0.0930 IoU 0.0488 ODS 0.2200
+ABL  blackhat full pipeline                      deepcrack F1 0.7846 IoU 0.6456 ODS 0.7583
+ABL  blackhat full pipeline                      cfd       F1 0.4919 IoU 0.3262 ODS 0.3799
+ABL  blackhat - pre-processing                   deepcrack F1 0.8071 IoU 0.6766 ODS 0.7632
+ABL  blackhat - pre-processing                   cfd       F1 0.4908 IoU 0.3252 ODS 0.3830
+ABL  blackhat - noise reduction                  deepcrack F1 0.7331 IoU 0.5786 ODS 0.6913
+ABL  blackhat - noise reduction                  cfd       F1 0.2669 IoU 0.1540 ODS 0.2841
+ABL  blackhat - crack enhancement                deepcrack F1 0.7139 IoU 0.5550 ODS 0.7085
+ABL  blackhat - crack enhancement                cfd       F1 0.0035 IoU 0.0017 ODS 0.2203
+ABL  blackhat - local threshold (global Otsu)    deepcrack F1 0.5374 IoU 0.3675 ODS 0.7583
+ABL  blackhat - local threshold (global Otsu)    cfd       F1 0.0964 IoU 0.0506 ODS 0.3799
+ABL  blackhat - local threshold (best fixed)     deepcrack F1 0.7826 IoU 0.6428 ODS 0.7583
+ABL  blackhat - local threshold (best fixed)     cfd       F1 0.2722 IoU 0.1575 ODS 0.3799
+ABL  blackhat - morphology                       deepcrack F1 0.7746 IoU 0.6322 ODS 0.7583
+ABL  blackhat - morphology                       cfd       F1 0.4549 IoU 0.2944 ODS 0.3799
+ABL  blackhat - component filter                 deepcrack F1 0.7359 IoU 0.5821 ODS 0.7583
+ABL  blackhat - component filter                 cfd       F1 0.2804 IoU 0.1630 ODS 0.3799
+ABL  blackhat - all post-processing              deepcrack F1 0.7335 IoU 0.5792 ODS 0.7583
+ABL  blackhat - all post-processing              cfd       F1 0.2880 IoU 0.1682 ODS 0.3799
+done
+evaluating frozen configs from classical_best.json
+TEST frangi  deepcrack F1 0.7042 P 0.8074 R 0.6244 IoU 0.5434 F1tol2 0.8127 ODS 0.6916 OIS 0.7814 408 ms
+TEST frangi  cfd       F1 0.4238 P 0.2988 R 0.7283 IoU 0.2689 F1tol2 0.6624 ODS 0.4421 OIS 0.4894 301 ms
+TEST gabor   deepcrack F1 0.6783 P 0.7184 R 0.6424 IoU 0.5132 F1tol2 0.7861 ODS 0.6845 OIS 0.7364 85 ms
+TEST gabor   cfd       F1 0.4610 P 0.3507 R 0.6724 IoU 0.2995 F1tol2 0.6884 ODS 0.4488 OIS 0.4997 91 ms
+TEST blackhat deepcrack F1 0.7846 P 0.9026 R 0.6939 IoU 0.6456 F1tol2 0.8656 ODS 0.7583 OIS 0.8170 59 ms
+TEST blackhat cfd       F1 0.4919 P 0.4344 R 0.5670 IoU 0.3262 F1tol2 0.6724 ODS 0.3799 OIS 0.4432 49 ms
+TEST sobel   deepcrack F1 0.5743 P 0.6412 R 0.5200 IoU 0.4028 F1tol2 0.7019 ODS 0.3918 OIS 0.5134 30 ms
+TEST sobel   cfd       F1 0.3063 P 0.2006 R 0.6477 IoU 0.1808 F1tol2 0.5048 ODS 0.1905 OIS 0.2560 27 ms
+TEST none    deepcrack F1 0.8240 P 0.8431 R 0.8057 IoU 0.7007 F1tol2 0.8893 ODS 0.7088 OIS 0.8256 14 ms
+TEST none    cfd       F1 0.0227 P 0.8160 R 0.0115 IoU 0.0115 F1tol2 0.0309 ODS 0.2200 OIS 0.3495 10 ms
+TEST canny   deepcrack F1 0.5133 P 0.6770 R 0.4133 IoU 0.3452 F1tol2 0.6643 ODS 0.2013 OIS 0.2153 10 ms
+TEST canny   cfd       F1 0.0071 P 0.6566 R 0.0036 IoU 0.0036 F1tol2 0.0086 ODS 0.0075 OIS 0.0052 7 ms
+ABL  none     full pipeline                      deepcrack F1 0.8240 IoU 0.7007 ODS 0.7088
+ABL  none     full pipeline                      cfd       F1 0.0227 IoU 0.0115 ODS 0.2200
+ABL  none     - noise reduction                  deepcrack F1 0.7591 IoU 0.6117 ODS 0.6771
+ABL  none     - noise reduction                  cfd       F1 0.1936 IoU 0.1072 ODS 0.2753
+ABL  none     - local threshold (global Otsu)    deepcrack F1 0.4586 IoU 0.2975 ODS 0.7088
+ABL  none     - local threshold (global Otsu)    cfd       F1 0.0842 IoU 0.0439 ODS 0.2200
+ABL  none     - local threshold (best fixed)     deepcrack F1 0.7171 IoU 0.5590 ODS 0.7088
+ABL  none     - local threshold (best fixed)     cfd       F1 0.0256 IoU 0.0130 ODS 0.2200
+ABL  none     - morphology                       deepcrack F1 0.8250 IoU 0.7022 ODS 0.7088
+ABL  none     - morphology                       cfd       F1 0.0219 IoU 0.0111 ODS 0.2200
+ABL  none     - component filter                 deepcrack F1 0.7659 IoU 0.6206 ODS 0.7088
+ABL  none     - component filter                 cfd       F1 0.0939 IoU 0.0493 ODS 0.2200
+ABL  none     - all post-processing              deepcrack F1 0.7663 IoU 0.6211 ODS 0.7088
+ABL  none     - all post-processing              cfd       F1 0.0930 IoU 0.0488 ODS 0.2200
+ABL  blackhat full pipeline                      deepcrack F1 0.7846 IoU 0.6456 ODS 0.7583
+ABL  blackhat full pipeline                      cfd       F1 0.4919 IoU 0.3262 ODS 0.3799
+ABL  blackhat - pre-processing                   deepcrack F1 0.8071 IoU 0.6766 ODS 0.7632
+ABL  blackhat - pre-processing                   cfd       F1 0.4908 IoU 0.3252 ODS 0.3830
+ABL  blackhat - noise reduction                  deepcrack F1 0.7331 IoU 0.5786 ODS 0.6913
+ABL  blackhat - noise reduction                  cfd       F1 0.2669 IoU 0.1540 ODS 0.2841
+ABL  blackhat - crack enhancement                deepcrack F1 0.7139 IoU 0.5550 ODS 0.7085
+ABL  blackhat - crack enhancement                cfd       F1 0.0035 IoU 0.0017 ODS 0.2203
+ABL  blackhat - local threshold (global Otsu)    deepcrack F1 0.5374 IoU 0.3675 ODS 0.7583
+ABL  blackhat - local threshold (global Otsu)    cfd       F1 0.0964 IoU 0.0506 ODS 0.3799
+ABL  blackhat - local threshold (best fixed)     deepcrack F1 0.7826 IoU 0.6428 ODS 0.7583
+ABL  blackhat - local threshold (best fixed)     cfd       F1 0.2722 IoU 0.1575 ODS 0.3799
+ABL  blackhat - morphology                       deepcrack F1 0.7746 IoU 0.6322 ODS 0.7583
+ABL  blackhat - morphology                       cfd       F1 0.4549 IoU 0.2944 ODS 0.3799
+ABL  blackhat - component filter                 deepcrack F1 0.7359 IoU 0.5821 ODS 0.7583
+ABL  blackhat - component filter                 cfd       F1 0.2804 IoU 0.1630 ODS 0.3799
+ABL  blackhat - all post-processing              deepcrack F1 0.7335 IoU 0.5792 ODS 0.7583
+ABL  blackhat - all post-processing              cfd       F1 0.2880 IoU 0.1682 ODS 0.3799
+done

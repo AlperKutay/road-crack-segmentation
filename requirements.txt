@@ -1,0 +1,10 @@
+# versions of the published runs (Python 3.12); torch and torchvision were CUDA 13.0 builds
+torch==2.14.1
+torchvision==0.29.1
+segmentation-models-pytorch==0.6.0
+opencv-python-headless==5.1.0.95
+scikit-image==0.26.0
+scipy==1.18.1
+numpy==2.5.5
+matplotlib==3.11.2
+tqdm==4.70.2

@@ -1,0 +1,15 @@
+# datasets are downloaded, not committed (see README)
+data/
+# model weights, probability maps and logs are written again by the scripts
+results/ckpt/
+results/pred/
+results/logs/
+results/cache/
+results/report/ckpt/
+results/report/pred/
+results/report/logs/
+figures/pipeline_*_steps/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
