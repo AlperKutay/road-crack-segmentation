@@ -1,0 +1,58 @@
+{
+ "stats": {
+  "deepcrack_train": {
+   "n": 270,
+   "crack_pixel_fraction": 0.029561280892565357
+  },
+  "deepcrack_val": {
+   "n": 30,
+   "crack_pixel_fraction": 0.02522259880514706
+  },
+  "deepcrack_test": {
+   "n": 237,
+   "crack_pixel_fraction": 0.04327073945018409
+  },
+  "cfd_test": {
+   "n": 118,
+   "crack_pixel_fraction": 0.016159350723870057
+  }
+ },
+ "pipeline_example": {
+  "none": "IMG_6537-4",
+  "blackhat": "11296-15"
+ },
+ "pipeline_steps": {
+  "none": {
+   "f1": 0.8385229118119774,
+   "width": 384,
+   "height": 544
+  },
+  "blackhat": {
+   "f1": 0.8118440779605346,
+   "width": 544,
+   "height": 384
+  }
+ },
+ "qualitative": [
+  {
+   "dataset": "deepcrack",
+   "percentile": 75,
+   "name": "11249-5"
+  },
+  {
+   "dataset": "deepcrack",
+   "percentile": 25,
+   "name": "IMG_6526-4"
+  },
+  {
+   "dataset": "cfd",
+   "percentile": 75,
+   "name": "034"
+  },
+  {
+   "dataset": "cfd",
+   "percentile": 25,
+   "name": "003"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+
+== deepcrack ==
+method                                       n   P      R      F1            IoU    F1@2px F1@5px ODS    OIS    ms
+Frangi + fixed threshold                     1  0.807  0.624  0.704±0.000  0.543  0.813  0.872  0.692  0.781  408
+Gabor bank + Sauvola                         1  0.718  0.642  0.678±0.000  0.513  0.786  0.864  0.684  0.736  85
+Black-hat + Sauvola                          1  0.903  0.694  0.785±0.000  0.646  0.866  0.898  0.758  0.817  59
+Sobel + Sauvola                              1  0.641  0.520  0.574±0.000  0.403  0.702  0.795  0.392  0.513  30
+Intensity + Sauvola                          1  0.843  0.806  0.824±0.000  0.701  0.889  0.911  0.709  0.826  14
+Canny                                        1  0.677  0.413  0.513±0.000  0.345  0.664  0.783  0.201  0.215  10
+U-Net (ResNet-34)                            3  0.915  0.774  0.838±0.009  0.722  0.915  0.945  0.852  0.859  6
+U-Net (ResNet-34) + Frangi                   3  0.912  0.777  0.839±0.008  0.723  0.912  0.940  0.849  0.852  6
+DeepLabV3+ (ResNet-34)                       3  0.880  0.802  0.839±0.004  0.723  0.924  0.953  0.845  0.849  5
+SegFormer (MiT-B0)                           3  0.900  0.756  0.821±0.011  0.697  0.907  0.938  0.835  0.845  7
+
+== cfd ==
+method                                       n   P      R      F1            IoU    F1@2px F1@5px ODS    OIS    ms
+Frangi + fixed threshold                     1  0.299  0.728  0.424±0.000  0.269  0.662  0.788  0.442  0.489  301
+Gabor bank + Sauvola                         1  0.351  0.672  0.461±0.000  0.300  0.688  0.804  0.449  0.500  91
+Black-hat + Sauvola                          1  0.434  0.567  0.492±0.000  0.326  0.672  0.737  0.380  0.443  49
+Sobel + Sauvola                              1  0.201  0.648  0.306±0.000  0.181  0.505  0.671  0.190  0.256  27
+Intensity + Sauvola                          1  0.816  0.012  0.023±0.000  0.011  0.031  0.034  0.220  0.350  10
+Canny                                        1  0.657  0.004  0.007±0.000  0.004  0.009  0.010  0.008  0.005  7
+U-Net (ResNet-34)                            3  0.817  0.345  0.483±0.060  0.320  0.685  0.735  0.576  0.523  6
+U-Net (ResNet-34) + Frangi                   3  0.805  0.414  0.547±0.003  0.377  0.773  0.828  0.632  0.602  6
+DeepLabV3+ (ResNet-34)                       3  0.713  0.370  0.483±0.059  0.320  0.673  0.730  0.564  0.523  6
+SegFormer (MiT-B0)                           3  0.681  0.449  0.540±0.022  0.370  0.752  0.816  0.591  0.575  8
+
+== ablation (F1) ==
+none      full pipeline                        deepcrack 0.824   cfd 0.023
+none      - noise reduction                    deepcrack 0.759   cfd 0.194   {'denoise': 'none'}
+none      - local threshold (global Otsu)      deepcrack 0.459   cfd 0.084   {'threshold': 'otsu', 'otsu_scale': 1.0, 'hysteresis': 0.0}
+none      - local threshold (best fixed)       deepcrack 0.717   cfd 0.026   {'threshold': 'fixed', 'fixed_t': 0.65, 'hysteresis': 0.0}
+none      - morphology                         deepcrack 0.825   cfd 0.022   {'close': 0, 'open': 0}
+none      - component filter                   deepcrack 0.766   cfd 0.094   {'min_area': 0, 'min_elongation': 0.0}
+none      - all post-processing                deepcrack 0.766   cfd 0.093   {'close': 0, 'open': 0, 'min_area': 0, 'min_elongation': 0.0}
+blackhat  full pipeline                        deepcrack 0.785   cfd 0.492
+blackhat  - pre-processing                     deepcrack 0.807   cfd 0.491   {'pre': 'none'}
+blackhat  - noise reduction                    deepcrack 0.733   cfd 0.267   {'denoise': 'none'}
+blackhat  - crack enhancement                  deepcrack 0.714   cfd 0.003   {'enhance': 'none'}
+blackhat  - local threshold (global Otsu)      deepcrack 0.537   cfd 0.096   {'threshold': 'otsu', 'otsu_scale': 1.0, 'hysteresis': 0.0}
+blackhat  - local threshold (best fixed)       deepcrack 0.783   cfd 0.272   {'threshold': 'fixed', 'fixed_t': 0.45, 'hysteresis': 0.0}
+blackhat  - morphology                         deepcrack 0.775   cfd 0.455   {'close': 0, 'open': 0}
+blackhat  - component filter                   deepcrack 0.736   cfd 0.280   {'min_area': 0, 'min_elongation': 0.0}
+blackhat  - all post-processing                deepcrack 0.734   cfd 0.288   {'close': 0, 'open': 0, 'min_area': 0, 'min_elongation': 0.0}
