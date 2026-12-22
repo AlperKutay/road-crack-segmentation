@@ -1,0 +1,73 @@
+
+== same_source ==
+U-Net                48.9±4.5 -> 51.5±4.0   diff +2.7 [-3.0, +8.3] p=0.259  up 3/5   precision 81.8->80.7 recall 35.0->38.0 iou 32.4->34.8 ods 58.3->60.0 f1_tol2 69.4->71.8
+U-Net + Frangi       54.8±1.4 -> 55.9±1.8   diff +1.0 [-2.3, +4.4] p=0.443  up 3/5   precision 80.2->80.0 recall 41.7->42.9 iou 37.8->38.8 ods 62.7->64.2 f1_tol2 76.6->78.6
+DeepLabV3+           48.3±4.3 -> 46.5±4.0   diff -1.8 [-9.9, +6.3] p=0.572  up 2/5   precision 71.3->72.6 recall 36.8->34.5 iou 32.0->30.4 ods 55.9->56.3 f1_tol2 66.9->66.1
+SegFormer            54.1±2.0 -> 48.0±5.4   diff -6.2 [-13.5, +1.1] p=0.079  up 1/5   precision 68.6->67.6 recall 44.8->37.5 iou 37.1->31.7 ods 59.5->53.0 f1_tol2 75.5->65.8
+mean of the models   51.5±2.1 -> 50.5±2.4   diff -1.1 [-4.3, +2.1] p=0.406  up 2/5
+
+== other_source ==
+U-Net                48.9±4.5 -> 53.7±1.6   diff +4.9 [-2.4, +12.1] p=0.136  up 4/5   precision 81.8->79.1 recall 35.0->40.7 iou 32.4->36.8 ods 58.3->60.3 f1_tol2 69.4->73.9
+U-Net + Frangi       54.8±1.4 -> 55.2±2.7   diff +0.4 [-1.8, +2.7] p=0.638  up 4/5   precision 80.2->77.3 recall 41.7->43.1 iou 37.8->38.2 ods 62.7->61.5 f1_tol2 76.6->76.7
+DeepLabV3+           48.3±4.3 -> 49.0±5.2   diff +0.7 [-8.0, +9.3] p=0.838  up 3/5   precision 71.3->69.2 recall 36.8->38.4 iou 32.0->32.6 ods 55.9->57.4 f1_tol2 66.9->69.6
+SegFormer            54.1±2.0 -> 48.2±5.9   diff -5.9 [-14.1, +2.3] p=0.115  up 1/5   precision 68.6->67.2 recall 44.8->38.3 iou 37.1->31.9 ods 59.5->56.5 f1_tol2 75.5->70.4
+mean of the models   51.5±2.1 -> 51.5±1.6   diff +0.0 [-2.8, +2.8] p=0.994  up 3/5
+
+== other_vs_same ==
+U-Net                51.5±4.0 -> 53.7±1.6   diff +2.2 [-3.6, +8.0] p=0.354  up 4/5   precision 80.7->79.1 recall 38.0->40.7 iou 34.8->36.8 ods 60.0->60.3 f1_tol2 71.8->73.9
+U-Net + Frangi       55.9±1.8 -> 55.2±2.7   diff -0.6 [-4.8, +3.6] p=0.704  up 3/5   precision 80.0->77.3 recall 42.9->43.1 iou 38.8->38.2 ods 64.2->61.5 f1_tol2 78.6->76.7
+DeepLabV3+           46.5±4.0 -> 49.0±5.2   diff +2.5 [-3.5, +8.5] p=0.315  up 3/5   precision 72.6->69.2 recall 34.5->38.4 iou 30.4->32.6 ods 56.3->57.4 f1_tol2 66.1->69.6
+SegFormer            48.0±5.4 -> 48.2±5.9   diff +0.3 [-6.1, +6.6] p=0.917  up 3/5   precision 67.6->67.2 recall 37.5->38.3 iou 31.7->31.9 ods 53.0->56.5 f1_tol2 65.8->70.4
+mean of the models   50.5±2.4 -> 51.5±1.6   diff +1.1 [-2.3, +4.5] p=0.428  up 3/5
+
+== same_source_epochs ==
+U-Net                48.3±6.0 -> 52.4±4.8   diff +4.1 [-21.0, +29.3] p=0.552  up 2/3   precision 81.7->80.7 recall 34.5->39.1 iou 32.0->35.6 ods 57.6->61.1 f1_tol2 68.5->73.9
+U-Net + Frangi       54.7±0.3 -> 57.5±3.8   diff +2.8 [-6.0, +11.5] p=0.306  up 2/3   precision 80.5->79.7 recall 41.4->45.1 iou 37.7->40.4 ods 63.2->65.6 f1_tol2 77.3->81.1
+DeepLabV3+           48.3±5.9 -> 50.0±1.6   diff +1.7 [-16.8, +20.2] p=0.731  up 2/3   precision 71.3->74.2 recall 37.0->37.8 iou 32.0->33.4 ods 56.4->59.0 f1_tol2 67.3->70.1
+SegFormer            54.0±2.2 -> 53.6±1.0   diff -0.4 [-7.6, +6.8] p=0.825  up 1/3   precision 68.1->68.2 recall 44.9->44.1 iou 37.0->36.6 ods 59.1->57.4 f1_tol2 75.2->73.1
+mean of the models   51.3±3.0 -> 53.4±1.9   diff +2.0 [-7.6, +11.7] p=0.457  up 2/3
+
+== other_source_deepcrack ==
+U-Net                83.5±0.9 -> 84.1±1.0   diff +0.6 [+0.1, +1.2] p=0.036  up 5/5   precision 91.5->90.2 recall 76.9->78.9 iou 71.7->72.6 ods 84.9->84.8 f1_tol2 91.3->91.7
+U-Net + Frangi       83.7±1.1 -> 83.7±1.0   diff -0.1 [-1.8, +1.7] p=0.936  up 2/5   precision 91.2->89.4 recall 77.4->78.6 iou 72.0->71.9 ods 84.7->84.1 f1_tol2 91.0->91.2
+DeepLabV3+           83.8±0.7 -> 82.0±0.8   diff -1.7 [-3.1, -0.4] p=0.024  up 0/5   precision 87.9->86.3 recall 80.0->78.2 iou 72.1->69.5 ods 84.3->82.5 f1_tol2 92.1->91.0
+SegFormer            82.5±0.9 -> 82.7±0.8   diff +0.2 [-1.4, +1.8] p=0.753  up 3/5   precision 90.4->87.3 recall 76.0->78.6 iou 70.2->70.5 ods 84.0->83.5 f1_tol2 91.1->91.8
+mean of the models   83.4±0.6 -> 83.1±0.2   diff -0.2 [-0.7, +0.2] p=0.215  up 2/5
+
+== both, tested on deepcrack ==
+U-Net                83.8±0.9 -> 83.1±0.2   diff -0.7 [-3.3, +1.8] p=0.344  up 1/3   precision 91.5->89.7 recall 77.4->77.5 iou 72.2->71.1 ods 85.2->83.8 f1_tol2 91.5->90.6
+U-Net + Frangi       83.9±0.8 -> 81.8±2.2   diff -2.1 [-5.7, +1.4] p=0.122  up 0/3   precision 91.2->89.1 recall 77.7->75.7 iou 72.3->69.2 ods 84.9->82.5 f1_tol2 91.2->89.4
+DeepLabV3+           83.9±0.4 -> 82.4±0.9   diff -1.5 [-3.4, +0.4] p=0.079  up 0/3   precision 88.0->87.8 recall 80.2->77.7 iou 72.3->70.1 ods 84.5->83.1 f1_tol2 92.4->91.2
+SegFormer            82.1±1.1 -> 81.1±2.6   diff -1.0 [-7.2, +5.2] p=0.565  up 1/3   precision 90.0->86.5 recall 75.6->76.5 iou 69.7->68.3 ods 83.5->81.7 f1_tol2 90.7->90.3
+mean of the models   83.5±0.5 -> 82.1±0.6   diff -1.3 [-2.5, -0.1] p=0.042  up 0/3
+
+== both, tested on cfd ==
+U-Net                48.3±6.0 -> 53.6±1.6   diff +5.3 [-11.7, +22.4] p=0.310  up 3/3   precision 81.7->79.4 recall 34.5->40.5 iou 32.0->36.7 ods 57.6->61.8 f1_tol2 68.5->75.7
+U-Net + Frangi       54.7±0.3 -> 57.5±2.0   diff +2.8 [-2.7, +8.4] p=0.160  up 3/3   precision 80.5->76.6 recall 41.4->46.2 iou 37.7->40.4 ods 63.2->63.8 f1_tol2 77.3->79.9
+DeepLabV3+           48.3±5.9 -> 52.1±1.3   diff +3.8 [-8.1, +15.7] p=0.303  up 2/3   precision 71.3->70.6 recall 37.0->41.3 iou 32.0->35.3 ods 56.4->59.7 f1_tol2 67.3->73.7
+SegFormer            54.0±2.2 -> 53.6±1.5   diff -0.4 [-2.5, +1.7] p=0.523  up 2/3   precision 68.1->64.8 recall 44.9->45.7 iou 37.0->36.6 ods 59.1->58.2 f1_tol2 75.2->77.2
+mean of the models   51.3±3.0 -> 54.2±0.7   diff +2.9 [-4.5, +10.3] p=0.232  up 2/3
+
+== both, tested on crack500 ==
+U-Net                33.2±4.2 -> 72.9±0.3   diff +39.7 [+28.5, +50.8] p=0.004  up 3/3   precision 26.9->70.9 recall 44.8->75.0 iou 20.0->57.4 ods 34.8->72.9 f1_tol2 38.1->79.7
+U-Net + Frangi       31.4±5.8 -> 72.1±0.9   diff +40.6 [+26.0, +55.3] p=0.007  up 3/3   precision 24.2->68.7 recall 47.4->75.8 iou 18.7->56.3 ods 33.5->72.1 f1_tol2 35.9->78.8
+DeepLabV3+           37.8±6.5 -> 72.9±0.1   diff +35.1 [+19.0, +51.2] p=0.011  up 3/3   precision 31.1->71.0 recall 50.8->74.9 iou 23.4->57.3 ods 41.0->73.0 f1_tol2 42.9->79.7
+SegFormer            54.6±1.8 -> 72.1±0.6   diff +17.5 [+11.8, +23.2] p=0.006  up 3/3   precision 58.6->69.5 recall 51.4->75.0 iou 37.6->56.4 ods 54.9->72.2 f1_tol2 62.6->78.8
+mean of the models   39.3±1.0 -> 72.5±0.2   diff +33.2 [+30.5, +35.9] p=0.000  up 3/3
+
+== classical ==
+classical_frangi     crack500 unseen 23.9 (P 17.4 R 38.1)   tuned on both: deepcrack 66.1 (P 78.8 R 56.9)  cfd 41.4 (P 32.3 R 57.7)  crack500 35.3 (P 40.5 R 31.2)
+classical_gabor      crack500 unseen 33.5 (P 35.3 R 31.9)   tuned on both: deepcrack 67.0 (P 65.4 R 68.7)  cfd 39.8 (P 28.3 R 67.1)  crack500 40.3 (P 46.1 R 35.8)
+classical_blackhat   crack500 unseen 27.3 (P 19.4 R 46.5)   tuned on both: deepcrack 76.0 (P 88.9 R 66.4)  cfd 26.9 (P 38.3 R 20.7)  crack500 40.7 (P 40.2 R 41.3)
+classical_sobel      crack500 unseen 12.7 (P 20.8 R 9.2)
+classical_none       crack500 unseen 31.5 (P 23.0 R 50.0)   tuned on both: deepcrack 68.0 (P 61.4 R 76.0)  cfd 25.3 (P 44.6 R 17.6)  crack500 46.6 (P 56.4 R 39.7)
+classical_canny      crack500 unseen 9.4 (P 5.7 R 25.9)
+
+== 237 Crack500 crops, tested on Crack500 ==
+ {'unet_none': 71.9, 'unet_frangi': 72.2, 'deeplabv3plus_none': 70.8, 'segformer_none': 69.9} {'mean': 0.7121305621801786, 'std': 0.007651431340780012, 'values': [0.7080934636674813, 0.7250282174128887, 0.709411245439824, 0.7055048167657437, 0.7126150676149551]} {'names': ['20160310_114441_641_1', '20160329_104100_641_721'], 'f1': [0.18749513353577824, 0.5826699834162521]}
+
+== hybrid inputs (seeds 0-2) ==
+RGB                    deepcrack F1 83.8±0.9 P 91.5 R 77.4 ODS 85.2   cfd F1 48.3±6.0 P 81.7 R 34.5 ODS 57.6
+RGB + Frangi           deepcrack F1 83.9±0.8 P 91.2 R 77.7 ODS 84.9   cfd F1 54.7±0.3 P 80.5 R 41.4 ODS 63.2
+RGB + Gabor            deepcrack F1 83.3±1.1 P 89.8 R 77.7 ODS 84.0   cfd F1 54.6±5.0 P 79.3 R 42.0 ODS 62.0
+RGB + Frangi + Gabor   deepcrack F1 82.7±0.8 P 90.9 R 75.8 ODS 83.6   cfd F1 55.4±3.9 P 78.7 R 42.9 ODS 62.0
